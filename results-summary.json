@@ -1,0 +1,42 @@
+{
+  "status": "negative",
+  "scope": "GPT semantic-token routing with a shared SoVITS decoder",
+  "groups": {
+    "group_d_dual": {
+      "heldout_samples": 30,
+      "heldout_tokens": 6917,
+      "oracle_ce_gain": 0.0854,
+      "audio_result": "negative; second expert mostly empty audio"
+    },
+    "single_character_dual_gpt": {
+      "heldout_samples": 29,
+      "heldout_tokens": 3029,
+      "oracle_ce_gain": 0.1514,
+      "best_single_cer": 0.0869,
+      "entropy_gate_cer": 0.1191
+    },
+    "same_cv_dual_character": {
+      "heldout_samples": 205,
+      "heldout_tokens": 26348,
+      "oracle_ce_gain": 0.2345,
+      "best_single_cer": 0.0450,
+      "second_single_cer": 0.0579,
+      "sentence_oracle_cer": 0.0397,
+      "sentence_gate_cer": 0.0502,
+      "sentence_classifier_cer": 0.0581,
+      "entropy_gate_cer": 0.0699,
+      "hard_learned_gate_cer": 0.998,
+      "soft_learned_gate_duration_guard": "2/30 passed",
+      "gt_token_decoder_ceiling": {
+        "base_v4": 0.0749,
+        "trained_sovits_v4_token": 0.0688,
+        "trained_sovits_v2_token": 0.0710,
+        "valid": false,
+        "reason": "injection/alignment/decoder ceiling not established"
+      }
+    }
+  },
+  "conclusion": "No audio benefit from per-token or sentence-level routing. Best single model remains 4.50% CER; sentence oracle 3.97% is an upper bound only.",
+  "assets_included": false
+}
+

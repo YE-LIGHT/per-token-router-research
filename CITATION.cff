@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference this negative result, please cite the report."
+title: "Per-token and sentence-level expert routing for GPT-SoVITS: a negative result"
+type: report
+authors:
+  - family-names: "YE-LIGHT"
+date-released: "2026-11-27"
+license: MIT
+url: "https://github.com/YE-LIGHT/per-token-router-research"

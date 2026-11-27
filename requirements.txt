@@ -1,0 +1,7 @@
+numpy
+torch
+soundfile
+librosa
+opencc-python-reimplemented
+faster-whisper
+scikit-learn
